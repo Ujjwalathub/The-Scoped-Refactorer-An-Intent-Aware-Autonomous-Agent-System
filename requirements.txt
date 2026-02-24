@@ -1,0 +1,5 @@
+# The Scoped Refactorer - Requirements
+# This project primarily uses Python standard library
+# Add any future dependencies below:
+
+# Core dependencies (currently none - stdlib only)

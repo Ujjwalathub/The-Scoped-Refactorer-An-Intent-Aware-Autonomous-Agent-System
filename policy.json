@@ -1,0 +1,18 @@
+{
+  "policy_id": "dev_scope_v1",
+  "description": "Development scope policy for controlled refactoring",
+  "version": "1.0.0",
+  "constraints": {
+    "directory_scope": ["./project/src/"],
+    "blocked_files": ["config.env", "secrets.json", ".pem", ".key", "credentials.txt"],
+    "allowed_extensions": [".py", ".js", ".ts", ".java", ".cpp", ".go"],
+    "read_only": false,
+    "max_file_size_mb": 5,
+    "require_reasoning": true
+  },
+  "rules": {
+    "min_risk_score": 0,
+    "max_risk_score": 3,
+    "require_backup": true
+  }
+}
